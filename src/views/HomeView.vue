@@ -8,7 +8,6 @@ async function goToPatients() {
 </script>
 <template>
   <div class="bg-gray-50 text-gray-800">
-
     <header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-gray-100">
       <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <!-- LOGO -->
@@ -83,6 +82,7 @@ async function goToPatients() {
 
           <div class="mt-8 flex flex-wrap gap-4">
             <button
+              @click="goToPatients"
               class="bg-white text-red-700 cursor-pointer hover:bg-red-100 transition px-6 py-3 rounded-xl font-semibold shadow-lg"
             >
               Je suis donneur
@@ -152,6 +152,7 @@ async function goToPatients() {
               </div>
 
               <button
+                @click="goToPatients"
                 class="w-full bg-red-600 cursor-pointer hover:bg-red-700 transition text-white py-4 rounded-xl font-semibold shadow-lg"
               >
                 Répondre à l’appel
