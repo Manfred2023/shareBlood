@@ -11,6 +11,7 @@ import HospitalDashboardView from '@/views/hospital/HospitalDashboardView.vue'
 import NewRequestView from '@/views/hospital/NewRequestView.vue'
 import DonorsView from '@/views/hospital/DonorsView.vue'
 import RequestsView from '@/views/hospital/RequestsView.vue'
+import CntsDashboard from '@/views/cnts/CntsDashboard.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -74,6 +75,11 @@ const router = createRouter({
       path: '/hospital-all-request',
       name: 'hospital-all-request',
       component: RequestsView,
+    },
+    {
+      path: '/cnts-dashboard',
+      name: 'cnts-dashboard',
+      component: CntsDashboard,
     },
   ],
 })
